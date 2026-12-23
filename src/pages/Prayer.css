@@ -1,0 +1,13 @@
+.pastor-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.pastor-photo {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}

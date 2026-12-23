@@ -1,0 +1,425 @@
+/* ================================
+   TESTIMONIES PAGE
+================================ */
+
+.testimonies-page {
+  background: #f5faff;
+  min-height: 100vh;
+  color: #17213b;
+}
+
+/* ================================
+   HERO
+================================ */
+
+.testimony-banner {
+  position: relative;
+  height: 300px;
+  background:
+    linear-gradient(
+      135deg,
+      rgba(10, 28, 65, 0.96),
+      rgba(24, 58, 112, 0.88)
+    );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+
+  .testimony-banner {
+  background-image: url("../assets/images/testimony-banner.jpg");
+  background-size: cover;
+  background-position: center;
+   background-repeat: no-repeat;
+}
+}
+
+.testimony-banner::before,
+.testimony-banner::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.testimony-banner::before {
+  width: 420px;
+  height: 420px;
+  right: -100px;
+  top: -180px;
+}
+
+.testimony-banner::after {
+  width: 300px;
+  height: 300px;
+  left: -120px;
+  bottom: -180px;
+}
+
+.banner-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(255, 255, 255, 0.08),
+      transparent 55%
+    );
+}
+
+.banner-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+}
+
+.banner-content h1 {
+  margin: 0;
+  color: white;
+  font-size: clamp(42px, 6vw, 72px);
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+
+/* ================================
+   CONTENT
+================================ */
+
+.testimony-content {
+  width: min(1180px, 92%);
+  margin: 0 auto;
+  padding: 90px 0;
+}
+
+.testimony-heading {
+  max-width: 720px;
+  margin-bottom: 55px;
+}
+
+.testimony-heading h2 {
+  margin: 0 0 14px;
+  color: #183d7a;
+  font-size: clamp(30px, 4vw, 46px);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+}
+
+.testimony-heading p {
+  margin: 0;
+  color: #71809b;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* ================================
+   LIST
+================================ */
+
+.testimony-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+
+/* ================================
+   TESTIMONY CARD
+================================ */
+
+.testimony-item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  align-items: center;
+  gap: 28px;
+
+  padding: 26px;
+
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(28, 65, 120, 0.08);
+  border-radius: 24px;
+
+  box-shadow:
+    0 12px 35px rgba(24, 61, 122, 0.07);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+
+  overflow: hidden;
+}
+
+.testimony-item::before {
+  content: "";
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  right: -55px;
+  bottom: -55px;
+  border-radius: 50%;
+  background: rgba(240, 189, 56, 0.08);
+}
+
+.testimony-item:hover {
+  transform: translateY(-6px);
+
+  box-shadow:
+    0 20px 45px rgba(24, 61, 122, 0.13);
+
+  border-color: rgba(240, 189, 56, 0.35);
+}
+
+/* ================================
+   CIRCLE IMAGE
+================================ */
+
+.testimony-image {
+  position: relative;
+
+  width: 150px;
+  height: 150px;
+
+  min-width: 150px;
+
+  border-radius: 50%;
+
+  background:
+    linear-gradient(
+      145deg,
+      #edf5fc,
+      #dceafa
+    );
+
+  border: 4px solid #f0bd38;
+
+  box-shadow:
+    0 8px 25px rgba(24, 61, 122, 0.15);
+
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.testimony-item:hover .testimony-image {
+  transform: scale(1.04);
+
+  box-shadow:
+    0 12px 30px rgba(24, 61, 122, 0.22);
+}
+
+/* ACTUAL PHOTO */
+
+.testimony-image img {
+  position: absolute;
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  border-radius: 50%;
+
+  display: block;
+
+  z-index: 2;
+
+  transition: transform 0.45s ease;
+}
+
+.testimony-item:hover .testimony-image img {
+  transform: scale(1.08);
+}
+
+/* ================================
+   PLACEHOLDER
+================================ */
+
+.placeholder-content {
+  position: relative;
+  z-index: 1;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  color: #31598f;
+
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.15;
+
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.image-placeholder {
+  background:
+    radial-gradient(
+      circle at 30% 25%,
+      #ffffff,
+      #e8f2fb 65%
+    );
+}
+
+/* ================================
+   TEXT
+================================ */
+
+.testimony-info {
+  position: relative;
+  z-index: 2;
+}
+
+.testimony-date {
+  display: inline-flex;
+  align-items: center;
+
+  margin-bottom: 9px;
+
+  color: #e1a900;
+
+  font-size: 11px;
+  font-weight: 800;
+
+  letter-spacing: 1.3px;
+}
+
+.testimony-info h3 {
+  margin: 0 0 12px;
+
+  color: #183d7a;
+
+  font-size: 20px;
+  line-height: 1.3;
+  font-weight: 800;
+}
+
+.testimony-info p {
+  margin: 0 0 17px;
+
+  color: #637492;
+
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* ================================
+   READ MORE
+================================ */
+
+.read-more {
+  padding: 0;
+
+  border: none;
+  background: transparent;
+
+  color: #2487e8;
+
+  font-size: 13px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  transition:
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.read-more:hover {
+  color: #e1a900;
+  transform: translateX(4px);
+}
+
+/* ================================
+   LOADING
+================================ */
+
+.testimony-loading {
+  margin-bottom: 30px;
+
+  padding: 18px 22px;
+
+  background: white;
+
+  border-radius: 14px;
+
+  color: #60708c;
+
+  text-align: center;
+
+  box-shadow:
+    0 8px 25px rgba(24, 61, 122, 0.06);
+}
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 900px) {
+  .testimony-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .testimony-content {
+    padding: 60px 0;
+  }
+
+  .testimony-item {
+    grid-template-columns: 1fr;
+    text-align: center;
+    justify-items: center;
+    padding: 30px 22px;
+  }
+
+  .testimony-info {
+    width: 100%;
+  }
+
+  .testimony-image {
+    width: 145px;
+    height: 145px;
+    min-width: 145px;
+  }
+
+  .testimony-heading {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .testimony-info h3 {
+    font-size: 19px;
+  }
+}
+
+.testimony-modal { position: fixed; inset: 0; z-index: 9999; display: flex; align-items: center; justify-content: center; padding: 25px; background: rgba(5, 12, 28, 0.82); backdrop-filter: blur(12px); animation: modalFade 0.25s ease; } .testimony-modal-content { position: relative; width: min(900px, 100%); max-height: 90vh; display: grid; grid-template-columns: 300px 1fr; overflow: hidden; background: #ffffff; border-radius: 24px; box-shadow: 0 30px 80px rgba(0, 0, 0, 0.3); animation: modalSlide 0.3s ease; } /* CLOSE BUTTON */ .testimony-modal-close { position: absolute; top: 18px; right: 18px; width: 42px; height: 42px; border: none; border-radius: 50%; background: rgba(255, 255, 255, 0.9); color: #111827; font-size: 28px; line-height: 1; cursor: pointer; z-index: 5; transition: 0.25s ease; } .testimony-modal-close:hover { background: #ed1b2f; color: white; transform: rotate(90deg); } /* MODAL IMAGE */ .modal-image { min-height: 430px; display: flex; align-items: center; justify-content: center; padding: 35px; background: radial-gradient( circle at center, rgba(237, 27, 47, 0.12), transparent 65% ), #f4f7fb; }
+ .modal-circle { width: 235px; height: 235px; border-radius: 50%; overflow: hidden; border: 6px solid #ffffff; box-shadow: 0 0 0 3px #ed1b2f, 0 18px 45px rgba(0, 0, 0, 0.18); } .modal-circle img { width: 100%; height: 100%; object-fit: cover; display: block; } /* DETAILS */ .modal-details { padding: 55px 55px 45px; overflow-y: auto; } .modal-date { display: inline-block; margin-bottom: 14px; font-size: 12px; font-weight: 800; letter-spacing: 1.5px; color: #ed1b2f; } .modal-details h2 { margin: 0; max-width: 550px; font-size: clamp(25px, 3vw, 38px); line-height: 1.15; color: #102a5c; } .modal-line { width: 55px; height: 4px; margin: 22px 0; border-radius: 10px; background: #ed1b2f; } .modal-details p { margin: 0; color: #526078; font-size: 16px; line-height: 1.9; } .modal-footer { margin-top: 30px; padding-top: 20px; border-top: 1px solid #e7ebf2; } .modal-footer span { font-size: 11px; font-weight: 800; letter-spacing: 1.5px; color: #102a5c; } /* ANIMATIONS */ @keyframes modalFade { from { opacity: 0; } to { opacity: 1; } } @keyframes modalSlide { from { opacity: 0; transform: translateY(25px) scale(0.97); } to { opacity: 1; transform: translateY(0) scale(1); } } /* MOBILE */ @media (max-width: 700px) { .testimony-modal { padding: 15px; }
+  .testimony-modal-content { grid-template-columns: 1fr; max-height: 92vh; overflow-y: auto; } .modal-image { min-height: 230px; padding: 30px; } 
+  .modal-circle { width: 170px; height: 170px; } 
+  .modal-details { padding: 30px 25px 35px; } .modal-details h2 { font-size: 25px; } .modal-details p { font-size: 15px; line-height: 1.8; } }
+  .testimony-modal-content {
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.testimony-full-text {
+  margin-top: 20px;
+}
+
+.testimony-full-text p {
+  margin: 0 0 18px;
+  line-height: 1.8;
+  font-size: 16px;
+  color: #4b5563;
+  white-space: pre-wrap;
+}

@@ -1,0 +1,403 @@
+/* ================================
+   SERMONS PAGE
+   Modern + Clean + Responsive
+================================ */
+
+.sermon-library {
+  background: #f6f8fc;
+  padding: 70px 0 90px;
+  min-height: 70vh;
+}
+
+.sermon-library .container {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+/* ================================
+   FILTER BUTTONS
+================================ */
+
+.sermon-library .filter-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 35px;
+}
+
+.sermon-library .filter-row button {
+  border: 1px solid #d9dfeb;
+  background: #ffffff;
+  color: #46536b;
+  padding: 12px 20px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.sermon-library .filter-row button:hover {
+  transform: translateY(-2px);
+  border-color: #d8482d;
+  color: #d8482d;
+  box-shadow: 0 8px 20px rgba(16, 26, 50, 0.08);
+}
+
+.sermon-library .filter-row button.active {
+  background: #d8482d;
+  border-color: #d8482d;
+  color: #ffffff;
+  box-shadow: 0 8px 20px rgba(227, 25, 55, 0.22);
+}
+
+/* ================================
+   SERMON CARD
+================================ */
+
+.sermon-library .audio-row {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 0;
+  overflow: hidden;
+
+  background: #ffffff;
+  border: 1px solid #e5e9f1;
+  border-radius: 18px;
+
+  margin-bottom: 24px;
+
+  box-shadow: 0 10px 35px rgba(16, 26, 50, 0.07);
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+
+  animation: sermonFadeUp 0.6s ease both;
+}
+
+.sermon-library .audio-row:hover {
+  transform: translateY(-5px);
+  border-color: #d7ddea;
+  box-shadow: 0 18px 45px rgba(16, 26, 50, 0.12);
+}
+
+/* ================================
+   SERMON IMAGE
+================================ */
+
+.sermon-library .audio-row > img {
+  width: 280px;
+  height: 205px;
+  display: block;
+  object-fit: cover;
+
+  transition: transform 0.5s ease;
+}
+
+.sermon-library .audio-row:hover > img {
+  transform: scale(1.04);
+}
+
+/* ================================
+   SERMON INFORMATION
+================================ */
+
+.sermon-library .audio-info {
+  padding: 25px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.sermon-library .audio-info small {
+  color: #d8482d;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.sermon-library .audio-info h3 {
+  color: #111d35;
+  font-size: 23px;
+  line-height: 1.3;
+  margin: 8px 0 7px;
+}
+
+.sermon-library .audio-info p {
+  color: #748096;
+  font-size: 14px;
+  margin: 0 0 14px;
+}
+
+/* ================================
+   AUDIO PLAYER
+================================ */
+
+.sermon-library .audio-info audio {
+  width: 100%;
+  height: 40px;
+  margin: 5px 0 17px;
+}
+
+/* ================================
+   ACTION BUTTONS
+================================ */
+
+.sermon-library .audio-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.sermon-library .audio-actions button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+
+  padding: 9px 15px;
+
+  border: 1px solid #dce2ec;
+  background: #ffffff;
+  color: #526078;
+
+  border-radius: 22px;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.sermon-library .audio-actions button:hover {
+  transform: translateY(-2px);
+  border-color: #d8482d;
+  color: #d8482d;
+  background: #fff8f9;
+}
+
+.sermon-library .audio-actions button:first-child {
+  background: #111d35;
+  color: #ffffff;
+  border-color: #111d35;
+}
+
+.sermon-library .audio-actions button:first-child:hover {
+  background: #d8482d;
+  border-color: #d8482d;
+}
+
+/* ================================
+   ANIMATION
+================================ */
+
+@keyframes sermonFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Different delay for each card */
+.sermon-library .audio-row:nth-child(2) {
+  animation-delay: 0.05s;
+}
+
+.sermon-library .audio-row:nth-child(3) {
+  animation-delay: 0.1s;
+}
+
+.sermon-library .audio-row:nth-child(4) {
+  animation-delay: 0.15s;
+}
+
+.sermon-library .audio-row:nth-child(5) {
+  animation-delay: 0.2s;
+}
+
+.sermon-library .audio-row:nth-child(6) {
+  animation-delay: 0.25s;
+}
+
+.sermon-library .audio-row:nth-child(7) {
+  animation-delay: 0.3s;
+}
+
+/* ================================
+   TABLET
+================================ */
+
+@media (max-width: 900px) {
+  .sermon-library {
+    padding: 55px 20px 70px;
+  }
+
+  .sermon-library .audio-row {
+    grid-template-columns: 220px 1fr;
+  }
+
+  .sermon-library .audio-row > img {
+    width: 220px;
+    height: 190px;
+  }
+
+  .sermon-library .audio-info {
+    padding: 22px;
+  }
+
+  .sermon-library .audio-info h3 {
+    font-size: 20px;
+  }
+}
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 650px) {
+  .sermon-library {
+    padding: 40px 15px 60px;
+  }
+
+  .sermon-library .filter-row {
+    gap: 8px;
+    margin-bottom: 25px;
+  }
+
+  .sermon-library .filter-row button {
+    padding: 10px 15px;
+    font-size: 13px;
+  }
+
+  .sermon-library .audio-row {
+    grid-template-columns: 1fr;
+    border-radius: 15px;
+  }
+
+  .sermon-library .audio-row > img {
+    width: 100%;
+    height: 220px;
+  }
+
+  .sermon-library .audio-info {
+    padding: 20px;
+  }
+
+  .sermon-library .audio-info h3 {
+    font-size: 19px;
+  }
+
+  .sermon-library .audio-info audio {
+    margin: 8px 0 15px;
+  }
+
+  .sermon-library .audio-actions {
+    gap: 7px;
+  }
+
+  .sermon-library .audio-actions button {
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+}
+
+/* ================================
+   SMALL PHONES
+================================ */
+
+@media (max-width: 400px) {
+  .sermon-library .audio-row > img {
+    height: 190px;
+  }
+
+  .sermon-library .audio-actions button {
+    flex: 1;
+  }
+}
+
+/* ================================
+   ACTIVE LIKE BUTTON
+================================ */
+
+.sermon-library .audio-actions button.liked {
+  background: #fff0f3;
+  color: #d8482d;
+  border-color: #d8482d;
+}
+
+.sermon-library .audio-actions button.liked:hover {
+  background: #d8482d;
+  color: #ffffff;
+}
+
+/* Icons */
+.sermon-library .audio-actions svg {
+  width: 16px;
+  height: 16px;
+}
+
+.sermon-video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  object-fit: cover;
+  display: block;
+}
+.audio-row {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 28px;
+  padding: 24px;
+  margin-bottom: 24px;
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.audio-row > img {
+  width: 280px;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 14px;
+  display: block;
+}
+
+.sermon-video {
+  width: 100%;
+  max-width: 700px;
+  max-height: 420px;
+  border-radius: 14px;
+  display: block;
+  background: #000;
+}
+
+@media (max-width: 700px) {
+  .audio-row {
+    grid-template-columns: 1fr;
+  }
+
+  .audio-row > img {
+    width: 100%;
+    height: 230px;
+  }
+}
+/* Non-blocking sync indicator — replaces the old full-page loading gate
+   that could hang the entire Sermons page on a slow/failed connection. */
+.sermons-syncing {
+  text-align: center;
+  padding: 10px 0 0;
+  color: #7a8699;
+  font-size: 0.9rem;
+}
